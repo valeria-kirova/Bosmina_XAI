@@ -1,3 +1,7 @@
+
+> **Data Availability Update (December 8, 2026):** We plan to deposit the microscopy image dataset in the BioImage Archive within the next few days. The dataset access link and its DOI will be added to this repository as soon as they become available.
+
+
 # Bosmina XAI: Expert-Grounded Grad-CAM Analysis
 
 Research notebook for fine-grained zooplankton classification, visual explainability, and exploratory saliency-guided representation learning.
