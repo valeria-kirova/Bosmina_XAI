@@ -199,18 +199,35 @@ The preceding study compares geometric morphometrics and convolutional neural ne
 
 [Related classification repository](https://github.com/valeria-kirova/BosminaClasiisication)
 
+
 ## Citation
 
-If you use this work in your research, please cite the accompanying manuscript:
+If you use this work or its implementation in your research, please cite the following publication:
+
+V. Kirova, V. Rubleva, A. Burlakov, V. Valiev and P. Garibian,
+"Explaining Intraspecific Morphological Variation in Bosmina Longirostris: Expert-Grounded Grad-CAM Analysis of Geographic and Ontogenetic Differences,"
+*2026 International Conference on Advanced Visual and Signal-Based Systems (AVSS)*,
+Lecce, Italy, 2026, pp. 1–6.
+
+- **Paper:** [IEEE Xplore](https://ieeexplore.ieee.org/document/11814981)
+- **DOI:** [10.1109/AVSS69871.2026.11814981](https://doi.org/10.1109/AVSS69871.2026.11814981)
+
+### BibTeX
 
 ```bibtex
-@unpublished{kirova2026bosminaXAI,
-  title = {Explaining Intraspecific Morphological Variation in {Bosmina longirostris}: Expert-Grounded {Grad-CAM} Analysis of Geographic and Ontogenetic Differences},
-  author = {Kirova, Valeriya and Rubleva, Vitaliia and Burlakov, Aleksei and Valiev, Vladimir and Garibian, Petr},
-  year = {2026},
-  note = {Manuscript},
-  url = {https://github.com/valeria-kirova/Bosmina_XAI}
+@inproceedings{kirova2026bosminaXAI,
+  author    = {Kirova, Valeriya and Rubleva, Vitaliia and Burlakov, Aleksei and Valiev, Vladimir and Garibian, Petr},
+  title     = {Explaining Intraspecific Morphological Variation in {Bosmina Longirostris}: Expert-Grounded {Grad-CAM} Analysis of Geographic and Ontogenetic Differences},
+  booktitle = {2026 International Conference on Advanced Visual and Signal-Based Systems (AVSS)},
+  year      = {2026},
+  pages     = {1--6},
+  address   = {Lecce, Italy},
+  publisher = {IEEE},
+  doi       = {10.1109/AVSS69871.2026.11814981},
+  url       = {https://ieeexplore.ieee.org/document/11814981}
 }
+```
+
 ```
 
 ## Acknowledgments
