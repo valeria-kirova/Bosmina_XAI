@@ -1,5 +1,7 @@
-
-> **Data Availability Update (December 8, 2026):** We plan to deposit the microscopy image dataset in the BioImage Archive within the next few days. The dataset access link and its DOI will be added to this repository as soon as they become available.
+> **Data Availability:** The microscopy image dataset is publicly available in the BioImage Archive.
+>
+> - **Dataset:** [BioImage Archive — S-BIAD4602](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD4602)
+> - **DOI:** [10.6019/S-BIAD4602](https://doi.org/10.6019/S-BIAD4602)
 
 
 # Bosmina XAI: Expert-Grounded Grad-CAM Analysis
@@ -203,10 +205,11 @@ The preceding study compares geometric morphometrics and convolutional neural ne
 
 [Related classification repository](https://github.com/valeria-kirova/BosminaClasiisication)
 
-
 ## Citation
 
-If you use this work or its implementation in your research, please cite the following publication:
+If you use this work, its implementation, or the associated microscopy image dataset in your research, please cite the corresponding publication and dataset.
+
+### Publication
 
 V. Kirova, V. Rubleva, A. Burlakov, V. Valiev and P. Garibian,
 "Explaining Intraspecific Morphological Variation in Bosmina Longirostris: Expert-Grounded Grad-CAM Analysis of Geographic and Ontogenetic Differences,"
@@ -216,7 +219,18 @@ Lecce, Italy, 2026, pp. 1–6.
 - **Paper:** [IEEE Xplore](https://ieeexplore.ieee.org/document/11814981)
 - **DOI:** [10.1109/AVSS69871.2026.11814981](https://doi.org/10.1109/AVSS69871.2026.11814981)
 
+### Dataset
+
+The microscopy image dataset associated with this study is publicly available in the BioImage Archive.
+
+- **Repository:** BioImage Archive (EMBL-EBI)
+- **Accession number:** S-BIAD4602
+- **Dataset:** [S-BIAD4602](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD4602)
+- **DOI:** [10.6019/S-BIAD4602](https://doi.org/10.6019/S-BIAD4602)
+
 ### BibTeX
+
+#### Publication
 
 ```bibtex
 @inproceedings{kirova2026bosminaXAI,
