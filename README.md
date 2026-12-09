@@ -245,6 +245,20 @@ The microscopy image dataset associated with this study is publicly available in
   url       = {https://ieeexplore.ieee.org/document/11814981}
 }
 ```
+#### Dataset
+
+```bibtex
+@misc{bosmina2026dataset,
+  author       = {AUTHOR_LIST},
+  title        = {DATASET_TITLE},
+  year         = {2026},
+  publisher    = {BioImage Archive, EMBL-EBI},
+  doi          = {10.6019/S-BIAD4602},
+  url          = {https://doi.org/10.6019/S-BIAD4602},
+  howpublished = {BioImage Archive},
+  note         = {Dataset, accession number S-BIAD4602}
+}
+```
 
 ```
 
